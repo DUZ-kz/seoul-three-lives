@@ -20,7 +20,7 @@ The static website is in `dist/`. The standalone edition is `delivery/Seoul.html
 
 ## Sources and approach
 
-Research citations and course connections are included under About & sources. The characters, employers, budgets, and choices are fictional. Exact financial outcomes illustrate trade-offs rather than predict typical lives.
+Research citations and course connections are included under About & sources. The characters, employers, budgets, and choices are fictional. Exact financial outcomes illustrate choices and compromises rather than predict typical lives.
 
 Each chapter posts one month of income and expenses. Recurring changes begin the following month. Deposits stay separate from cash, and shop finances stay separate from household finances. Uncovered costs are tracked without interest.
 

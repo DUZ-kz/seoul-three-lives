@@ -12,7 +12,7 @@ export function ChoiceWorkbench({person,state,onCommit}:{person:Person;state:Sta
   ['Personal cash',won(state.cash),won(next.cash)],
   ['Uncovered costs',won(state.debt),won(next.debt)],
   ['Monthly expenses',won(state.expense),won(next.expense)],
-  ['One-way commute',state.commute+' min',next.commute+' min'],
+  ['Commute each way',state.commute+' min',next.commute+' min'],
   ['Extra hours per week',(state.hours>0?'+':'')+state.hours+' h',(next.hours>0?'+':'')+next.hours+' h'],
   ...(person.business===undefined?[
    ['Monthly income',won(state.income),won(next.income)]
